@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es-PY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-en="imagin.ar — Automation and AI for businesses in Paraguay">imagin.ar — Automatización e IA para empresas de Paraguay</title>
+<meta name="description" content="Automatizaciones, asistentes con IA y software a medida para empresas de Paraguay." data-en-content="Automation, AI assistants and custom software for businesses in Paraguay.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=Fragment+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/i18n.js" defer></script>
+<script src="js/demo.js" defer></script>
+<script src="js/chat.js" defer></script>
+<script src="js/contact.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="msg" viewBox="0 0 18 18"><path d="M2.5 3.500h13v9h-7L5 15.500v-3H2.500z"/></symbol>
+<symbol id="ai" viewBox="0 0 18 18"><path d="M9 2l1.600 4.400L15 8l-4.400 1.600L9 14l-1.600-4.400L3 8l4.400-1.600zM14 13v3M12.500 14.500h3"/></symbol>
+<symbol id="table" viewBox="0 0 18 18"><path d="M2.500 3h13v12h-13zM2.500 7h13M2.500 11h13M7 7v8"/></symbol>
+<symbol id="mail" viewBox="0 0 18 18"><path d="M2.500 4h13v10h-13zM3 4.500l6 5 6-5"/></symbol>
+<symbol id="user" viewBox="0 0 18 18"><circle cx="9" cy="6" r="3"/><path d="M3.500 15c.8-3 3-4.200 5.500-4.200s4.700 1.200 5.500 4.200"/></symbol>
+<symbol id="clock" viewBox="0 0 18 18"><circle cx="9" cy="9" r="6.500"/><path d="M9 5.500V9l2.500 1.500"/></symbol>
+<symbol id="doc" viewBox="0 0 18 18"><path d="M4.500 2h6L14 5.500V16H4.500zM10 2.500V6h3.500M7 10h4.500M7 13h3"/></symbol>
+<symbol id="code" viewBox="0 0 18 18"><path d="M6 5L2 9l4 4M12 5l4 4-4 4M10.500 3.500l-3 11"/></symbol>
+<symbol id="compass" viewBox="0 0 18 18"><circle cx="9" cy="9" r="6.500"/><path d="M11.800 6.200l-1.700 3.900-3.900 1.700 1.700-3.900z"/></symbol>
+<symbol id="bolt" viewBox="0 0 18 18"><path d="M10 2L4 10h4.500L8 16l6-8h-4.500z"/></symbol>
+<symbol id="menu" viewBox="0 0 18 18"><path d="M3 6h12M3 12h12"/></symbol>
+</svg>
+
+<header><div class="w">
+<a class="logo" href="#"><svg viewBox="0 0 30 18"><circle cx="6" cy="9" r="4.500"/><circle cx="24" cy="9" r="4.500"/><path d="M10.500 9h9"/></svg>imagin.ar</a>
+<nav><a href="#servicios" data-en="Services">Servicios</a><a href="#demo" data-en="Demo">Demo</a><a href="#proceso" data-en="Process">Proceso</a><a href="#preguntas" data-en="FAQ">Preguntas</a></nav>
+<button class="lang" data-lang>EN</button>
+<a class="btn" href="#contacto" data-en="Free review">Revisión gratis</a>
+<button class="burger" data-menu aria-label="Menú" data-en-aria="Menu" aria-expanded="false"><svg class="i"><use href="#menu"/></svg></button>
+</div></header>
+
+<main>
+<section class="hero">
+<div class="load">
+<div class="pill"><b data-en="AI + automation">IA + automatización</b><span data-en="for businesses in Paraguay">para empresas de Paraguay</span></div>
+<h1 data-en="Connect your tools.<br>Let them <span>work</span> on their own.">Conectá tus herramientas.<br>Que trabajen <span>solas</span>.</h1>
+<p class="s" data-en="We design, build and look after automations, AI assistants and custom software for your business.">Diseñamos, armamos y cuidamos automatizaciones, asistentes con IA y software a medida para tu empresa.</p>
+<div class="acts"><a class="btn" href="#contacto" data-en="Book a free 30-minute review">Agendar revisión gratis de 30 min</a><a class="btn g" href="#servicios" data-en="What we build">Qué armamos</a></div>
+</div>
+<div class="editor" id="demo">
+<div class="ebar" role="tablist">
+<button class="tab" type="button" data-flow="0" aria-selected="true" data-en="Orders">Pedidos</button>
+<button class="tab" type="button" data-flow="1" aria-selected="false" data-en="Invoices">Facturas</button>
+<button class="tab" type="button" data-flow="2" aria-selected="false" data-en="Appointments">Turnos</button>
+<span class="tag" data-en="· example">· ejemplo</span>
+<button class="btn run" type="button" id="run"><svg class="i"><use href="#bolt"/></svg><span data-en="Run test">Probar</span></button>
+</div>
+<div class="canvas" id="canvas"><div class="world" id="world"><svg id="wires"></svg></div></div>
+<div class="log" aria-live="polite"><span id="log"></span><span class="hint" data-en="drag the nodes">arrastrá los nodos</span></div>
+</div>
+<div class="marq" aria-hidden="true"><div id="marq"></div></div>
+</section>
+
+<section class="w pad" id="servicios">
+<div class="head" data-reveal><h2 data-en="Four stations on the same line">Cuatro estaciones de la misma línea</h2><p data-en="Start with one. Each piece connects with the next when your business needs it.">Empezás por una. Cada pieza se conecta con la siguiente cuando tu empresa la necesita.</p></div>
+<div class="pipe">
+<div class="st" style="--c:var(--pink)" data-reveal><span class="knob"><svg class="i"><use href="#bolt"/></svg></span>
+<div class="txt"><h3 data-en="Automation">Automatización</h3><p data-en="What you copy from one place to another today starts moving by itself.">Lo que hoy copiás de un lado a otro empieza a moverse solo.</p><div class="tags"><span data-en="orders">pedidos</span><span data-en="invoices">facturas</span><span data-en="reminders">recordatorios</span><span data-en="reports">reportes</span></div></div>
+<div class="art"><div class="win"><table><tr><th data-en="Order">Pedido</th><th data-en="Source">Origen</th><th data-en="Status">Estado</th></tr><tr><td>#0142</td><td>WhatsApp</td><td><span class="chip" style="--k:var(--mint)" data-en="Loaded">Cargado</span></td></tr><tr><td>#0143</td><td data-en="Mail">Correo</td><td><span class="chip" style="--k:var(--mint)" data-en="Loaded">Cargado</span></td></tr><tr><td>#0144</td><td data-en="Web form">Formulario</td><td><span class="chip" style="--k:var(--amber)" data-en="To check">Revisar</span></td></tr><tr><td>#0145</td><td>WhatsApp</td><td><span class="chip" style="--k:var(--vio)" data-en="Reading">Leyendo</span></td></tr></table><p class="axis" data-en="Example data">Datos de ejemplo</p></div></div></div>
+<div class="st" style="--c:var(--vio)" data-reveal><span class="knob"><svg class="i"><use href="#ai"/></svg></span>
+<div class="txt"><h3 data-en="AI automation and assistants">Automatización con IA y asistentes</h3><p data-en="AI reads messages and documents, answers from your information and asks for help when unsure.">La IA lee mensajes y documentos, responde con tu información y pide ayuda cuando duda.</p><div class="tags"><span data-en="chat">chat</span><span data-en="documents">documentos</span><span data-en="internal search">búsqueda interna</span></div></div>
+<div class="art"><div class="win"><div class="bub me" data-en="What is the return period?">¿Cuál es el plazo de devolución?</div><div class="bub"><span data-en="10 days, with the receipt and the product unused.">10 días, con el comprobante y el producto sin uso.</span><span class="src" data-en="source: policies.pdf, p. 2 (example)">fuente: politicas.pdf, pág. 2 (ejemplo)</span></div><div class="bub me" data-en="And for sale items?">¿Y los de oferta?</div><div class="bub" data-en="Not sure. I'm passing it to a person.">No estoy seguro. Se lo paso a una persona.</div></div></div></div>
+<div class="st" style="--c:var(--mint)" data-reveal><span class="knob"><svg class="i"><use href="#compass"/></svg></span>
+<div class="txt"><h3 data-en="AI and software consulting">Consultoría de IA y de software</h3><p data-en="We sort your tasks by effort and value, and tell you which ones to leave alone.">Ordenamos tus tareas por esfuerzo y valor, y te decimos cuáles conviene no tocar.</p><div class="tags"><span data-en="process review">revisión de procesos</span><span data-en="tool choice">elección de herramientas</span><span data-en="plan">plan</span></div></div>
+<div class="art"><div class="win"><div class="mx"><b class="hi" style="--x:6%;--y:8%" data-en="Orders">Pedidos</b><b class="hi" style="--x:24%;--y:34%" data-en="Reminders">Recordatorios</b><b style="--x:56%;--y:14%" data-en="Stock">Stock</b><b style="--x:12%;--y:70%" data-en="Signatures">Firmas</b><b style="--x:58%;--y:66%" data-en="Payroll">Sueldos</b></div><p class="axis" data-en="effort → · value ↑ · example">esfuerzo → · valor ↑ · ejemplo</p></div></div></div>
+<div class="st" style="--c:var(--amber)" data-reveal><span class="knob"><svg class="i"><use href="#code"/></svg></span>
+<div class="txt"><h3 data-en="Custom software, web and Android">Software a medida, web y Android</h3><p data-en="Panels, sites and apps for the part no ready-made tool covers.">Paneles, sitios y apps para la parte que ninguna herramienta lista cubre.</p><div class="tags"><span>web</span><span>Android</span><span data-en="integrations">integraciones</span></div></div>
+<div class="art"><div class="win"><div class="shell"><u>GET</u> /pedidos?estado=nuevo
+<s>200</s> [ { "id": 142, … } ]
+<u>POST</u> /avisos
+<s>201</s> { "enviado": true }
+<u>PATCH</u> /stock/CJ-01
+<s>200</s> { "quedan": 14 }</div></div><div class="appc"><b data-en="Stock">Stock</b><i></i><i></i><i></i></div></div></div>
+</div>
+</section>
+
+<section class="how" id="proceso"><div class="w">
+<h2 data-en="From “we do it by hand” to work that runs itself">De «lo hacemos a mano» a que se haga solo</h2>
+<div class="big">
+<article class="bs" data-reveal><em>1</em><small data-en="free · 30 min">gratis · 30 min</small><h3 data-en="We listen">Escuchamos</h3><p data-en="You show us one repeated task, the way you do it today.">Nos mostrás una tarea repetida, tal como la hacés hoy.</p></article>
+<article class="bs" data-reveal><em>2</em><small data-en="on paper">en papel</small><h3 data-en="We draw it">Lo dibujamos</h3><p data-en="Steps, exceptions and who approves what. You correct it before we build.">Pasos, excepciones y quién aprueba qué. Lo corregís antes de armar.</p></article>
+<article class="bs" data-reveal><em>3</em><small data-en="with real cases">con casos reales</small><h3 data-en="We build and test">Armamos y probamos</h3><p data-en="It runs next to your manual way until the team trusts it.">Corre al lado de tu forma manual hasta que el equipo confíe.</p></article>
+<article class="bs" data-reveal><em>4</em><small data-en="afterwards">después</small><h3 data-en="We look after it">Lo cuidamos</h3><p data-en="Error alerts, adjustments and a written guide that stays with you.">Avisos de errores, ajustes y una guía escrita que queda con vos.</p></article>
+</div></div></section>
+
+<section class="w pad" id="preguntas">
+<div class="head"><h2 data-en="Before you ask">Antes de que preguntes</h2><p data-en="And if something is missing, write to hola@imagin.ar.">Y si falta algo, escribinos a hola@imagin.ar.</p></div>
+<div class="faq">
+<details open><summary data-en="What can be automated?">¿Qué se puede automatizar?</summary><p data-en="Repeated tasks with clear rules. What needs judgement is prepared by the system and approved by a person.">Tareas repetidas con reglas claras. Lo que requiere criterio, el sistema lo prepara y lo aprueba una persona.</p></details>
+<details><summary data-en="What if something fails?">¿Y si algo falla?</summary><p data-en="It stops, keeps the case and notifies someone. We define who before going live.">Se frena, guarda el caso y avisa. Definimos a quién antes de ponerlo en marcha.</p></details>
+<details><summary data-en="Do I need to change tools?">¿Tengo que cambiar de herramientas?</summary><p data-en="Usually not: we connect what you already use.">En general no: conectamos lo que ya usás.</p></details>
+<details><summary data-en="What does it cost?">¿Cuánto cuesta?</summary><p data-en="It depends on the task. The first 30-minute review is free.">Depende de la tarea. La primera revisión de 30 minutos es gratis.</p></details>
+</div>
+</section>
+
+<section class="w pad" id="contacto">
+<div class="cta" data-reveal>
+<div><h2 data-en="Show us the task you'd love to drop">Mostranos la tarea que querés soltar</h2><p data-en="30 minutes, free. We tell you if it can be automated and where we would start.">30 minutos, gratis. Te decimos si se puede automatizar y por dónde empezaríamos.</p><a class="mail" href="mailto:hola@imagin.ar">hola@imagin.ar</a></div>
+<form id="contact-form">
+<label><span data-en="name">nombre</span><input name="name" autocomplete="name" minlength="2" maxlength="80" required></label>
+<label><span data-en="email or WhatsApp">correo o WhatsApp</span><input name="contact" maxlength="120" required></label>
+<label><span data-en="where to start">por dónde empezar</span><select name="topic"><option value="Pedidos" data-en="Orders">Pedidos</option><option value="Facturas" data-en="Invoices">Facturas</option><option value="Atención a clientes" data-en="Customer service">Atención a clientes</option><option value="Otra cosa" data-en="Something else">Otra cosa</option></select></label>
+<label><span data-en="tell us">contanos</span><textarea name="message" rows="3" minlength="5" maxlength="2000" required data-en-ph="Today we do it like this…" placeholder="Hoy lo hacemos así…"></textarea></label>
+<div class="hp" aria-hidden="true"><label>website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<div id="challenge"></div>
+<button class="btn" style="height:48px" data-en="Request the review">Pedir la revisión</button>
+<p data-result role="status"></p>
+<p class="consent" data-en='We use your details only to reply. <a href="privacidad.html">Privacy</a>.'>Usamos tus datos solo para responderte. <a href="privacidad.html">Privacidad</a>.</p>
+</form>
+</div>
+</section>
+</main>
+
+<footer><div class="w">
+<div class="giant" aria-hidden="true">imagin.ar</div>
+<div class="ft"><span data-en="Automation, AI and software for businesses.">Automatización, IA y software para empresas.</span><span><a href="mailto:hola@imagin.ar">hola@imagin.ar</a><a href="https://3d.imagin.ar" data-en="3D Design">Diseño 3D</a><a href="privacidad.html" data-en="Privacy">Privacidad</a></span></div>
+</div></footer>
+
+</body>
+</html>

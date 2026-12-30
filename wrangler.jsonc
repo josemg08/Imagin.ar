@@ -1,0 +1,11 @@
+{
+  // The Worker name must match the one in the Cloudflare dashboard.
+  "name": "imagin",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "ai": { "binding": "AI" },
+  "send_email": [{ "name": "EMAIL" }],
+  "keep_vars": true,
+  "observability": { "enabled": true }
+}

@@ -1,7 +1,7 @@
 // The assistant's conversation rules. It is short on purpose: its job is to hand the visitor to a person.
 export const MAX_TURNS = 3;
 const MAX_CHARS = 500;
-const DEFAULT_MODEL = '@cf/meta/llama-3.1-8b-instruct-fp8-fast';
+const DEFAULT_MODEL = '@cf/meta/llama-4-scout-17b-16e-instruct';
 
 const HANDOFF = {
   es: 'Para seguir, dejanos tus datos en el formulario o escribinos a hola@imagin.ar.',

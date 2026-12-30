@@ -19,7 +19,7 @@ nav{display:flex;gap:28px;font-size:15px;color:var(--mut)}nav a{text-decoration:
 .pill b{font-weight:400;padding:2px 8px;border-radius:99px;background:#ff5b8d22;color:var(--pink)}
 h1{position:relative;font-size:clamp(44px,7.4vw,94px);line-height:1;letter-spacing:-.048em;font-weight:700;max-width:12em;margin:24px auto 22px}
 h1 span{background:linear-gradient(95deg,var(--pink),var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p.s{position:relative;color:var(--mut);font-size:19px;max-width:34em;margin:0 auto 30px}
+.hero p.s{position:relative;color:var(--mut);font-size:19px;max-width:34em;margin:0 auto 30px;padding:0 20px}
 .acts{position:relative;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.acts .btn{height:50px;padding:0 24px}
 .load>*{animation:up .9s var(--e) both}.load>:nth-child(2){animation-delay:.08s}.load>:nth-child(3){animation-delay:.16s}.load>:nth-child(4){animation-delay:.24s}
 @keyframes up{from{opacity:0;transform:translateY(22px)}}

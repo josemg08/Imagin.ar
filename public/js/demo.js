@@ -35,7 +35,7 @@ function wires(){
 }
 $('#run').onclick=()=>{
  timers.forEach(clearTimeout);const ns=$$('.n',world);ns.forEach(n=>n.classList.remove('lit'));
- [0,1,2,3,4].forEach((i,k)=>timers.push(setTimeout(()=>{ns[i].classList.add('lit');$('#log').innerHTML=`<b>✓</b> ${tx(F[flow][i][2])}${k===4?L(' · listo (ejemplo)',' · done (example)'):''}`},k*650)));
+ [0,1,2,3,4].forEach((i,k)=>timers.push(setTimeout(()=>{ns[i].classList.add('lit');$('#log').innerHTML=`<b>✓</b> ${tx(F[flow][i][2])}${k===4?L(' · circuito completo (ejemplo)',' · circuit complete (example)'):''}`},k*650)));
 };
 $$('.tab').forEach(t=>t.onclick=()=>{flow=+t.dataset.flow;$$('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));build()});
 addEventListener('resize',()=>{layout();fit();wires()});

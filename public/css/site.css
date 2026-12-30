@@ -129,3 +129,4 @@ header .w{gap:10px}header .btn{height:36px;font-size:13px;padding:0 12px}
 footer{padding-top:64px}
 }
 .consent{font-size:12.5px;color:var(--mut)}
+.tool{position:relative;max-width:40em;margin:22px auto 0;padding:0 20px;color:var(--mut);font-size:15px}.tool b{color:var(--ink)}

@@ -10,7 +10,7 @@ const F=[
 [['msg','#5ee6b0',['Pide un turno','Asks for a slot'],'web · WhatsApp'],['ai','#a67bff',['IA entiende el día','AI reads the date'],['fecha · hora','date · time']],['clock','#ffbd5c',['Buscar hueco','Find a slot'],['agenda','calendar']],['bolt','#ff5b8d',['Reservar','Book it'],['agenda','calendar']],['mail','#5ee6b0',['Mandar recordatorio','Send reminder'],['el día antes','day before']],['user','#ffbd5c',['Derivar a persona','Hand to a person'],['si no hay hueco','if full']]]];
 const E=[[0,1],[1,2],[2,3],[3,4],[2,5]];
 const wide=[[20,190],[255,100],[490,200],[725,110],[955,210],[725,345]];
-const narrow=[[12,20],[138,115],[12,215],[138,310],[12,405],[138,515]];
+const narrow=[[12,20],[138,115],[4,223],[148,336],[148,521],[4,428]];
 let flow=0,pos,isNarrow,timers=[];
 const world=$('#world'),svg=$('#wires');
 function layout(){const n=innerWidth<=900;if(n===isNarrow)return;isNarrow=n;pos=(n?narrow:wide).map(p=>[...p]);build()}

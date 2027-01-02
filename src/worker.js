@@ -9,11 +9,16 @@ const json = (data, status = 200) => Response.json(data, { status, headers: { 'c
 async function human(token, env, request) {
   if (!env.TURNSTILE_SECRET) return true;
   if (typeof token !== 'string' || !token) return false;
-  const response = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
-    method: 'POST',
-    body: new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: token, remoteip: request.headers.get('cf-connecting-ip') || '' })
-  });
-  return (await response.json()).success === true;
+  try {
+    const response = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+      method: 'POST',
+      body: new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: token, remoteip: request.headers.get('cf-connecting-ip') || '' })
+    });
+    return (await response.json()).success === true;
+  } catch (error) {
+    console.error('challenge not checked:', error.message); // the form then offers plain email
+    return false;
+  }
 }
 
 async function sendLead(body, env, request) {

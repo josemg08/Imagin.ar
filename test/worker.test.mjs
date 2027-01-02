@@ -29,6 +29,14 @@ test('requires a Turnstile token once a secret is set', async () => {
   const r = await worker.fetch(post('/api/lead', lead), { ...env(), TURNSTILE_SECRET: 's' });
   assert.equal(r.status, 403);
 });
+test('refuses the lead when Turnstile cannot be reached', async () => {
+  const real = globalThis.fetch;
+  globalThis.fetch = async () => { throw new Error('down'); };
+  try {
+    const r = await worker.fetch(post('/api/lead', { ...lead, token: 't' }), { ...env(), TURNSTILE_SECRET: 's' });
+    assert.equal(r.status, 403);
+  } finally { globalThis.fetch = real; }
+});
 test('everything else is a static asset', async () => {
   assert.equal(await (await worker.fetch(new Request('https://imagin.ar/'), env())).text(), 'asset');
 });
